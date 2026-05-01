@@ -78,7 +78,7 @@ The expected return reflects NVIDIA’s risk level compared with the broader mar
 
 Free Cash Flow was analyzed using:
 
-```text
+
 Free Cash Flow = Operating Cash Flow - Capital Expenditure
 NVIDIA shows significantly stronger free cash flow generation compared with AMD, supporting its ability to reinvest, expand, and create shareholder value.
 
